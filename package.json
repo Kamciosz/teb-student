@@ -26,7 +26,7 @@
     "@tiptap/pm": "3.32.0",
     "@tiptap/react": "3.32.0",
     "@tiptap/starter-kit": "3.32.0",
-    "better-auth": "1.7.12",
+    "better-auth": "1.7.31",
     "drizzle-orm": "0.45.4",
     "hono": "4.13.13",
     "mediabunny": "1.61.3",
